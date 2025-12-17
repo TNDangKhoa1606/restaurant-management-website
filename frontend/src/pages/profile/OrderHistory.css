@@ -1,0 +1,222 @@
+.order-history-section {
+    animation: fadeInUp 0.5s ease-out;
+}
+
+.order-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.order-card {
+    background-color: #f8f9fa;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: box-shadow 0.2s ease;
+}
+
+.order-card:hover {
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+}
+
+.order-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: var(--bg-light);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.order-id {
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+.order-status {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+/* Trạng thái đặt bàn trong Profile (Đã đặt / Đang phục vụ / Đã checkout / Đã hủy) */
+.order-status.status-pending {
+    background: linear-gradient(135deg, #d97706, #f59e0b);
+    color: #fffbeb;
+}
+
+.order-status.status-completed {
+    background: linear-gradient(135deg, #15803d, #16a34a);
+    color: #ecfdf3;
+}
+
+.order-status.status-cancelled {
+    background: linear-gradient(135deg, #b91c1c, #dc2626);
+    color: #fef2f2;
+}
+
+.status-hoan-thanh {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.status-da-huy {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.status-dang-giao {
+    background-color: #cce5ff;
+    color: #004085;
+}
+
+.order-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 20px;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.order-total {
+    font-weight: 600;
+    color: var(--color-secondary);
+}
+
+.btn-view-detail {
+    padding: 8px 15px;
+    background-color: var(--bg-light);
+    border: 1px solid var(--border-color);
+    color: var(--text-dark);
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.btn-view-detail:hover {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    color: var(--bg-dark-2);
+}
+
+.btn-review {
+    padding: 8px 16px;
+    background-color: #ffc107;
+    border: none;
+    border-radius: 6px;
+    color: #333;
+    font-weight: 500;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-review:hover {
+    background-color: #ffb300;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 193, 7, 0.3);
+}
+
+.btn-review-update {
+    background-color: #e0e0e0;
+    color: #555;
+}
+
+.btn-review-update:hover {
+    background-color: #d0d0d0;
+}
+
+.review-done-badge {
+    padding: 6px 12px;
+    background-color: #d4edda;
+    color: #155724;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.order-card-review {
+    padding: 15px 20px;
+    background: linear-gradient(135deg, #fffbeb, #fef3c7);
+    border-top: 1px solid #fcd34d;
+}
+
+.review-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.review-label {
+    font-weight: 500;
+    color: #92400e;
+    font-size: 0.9rem;
+}
+
+.review-stars {
+    color: #f59e0b;
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+}
+
+.review-rating-text {
+    color: #92400e;
+    font-size: 0.85rem;
+}
+
+.review-comment-text {
+    margin: 10px 0 0 0;
+    color: #78350f;
+    font-style: italic;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.history-pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.history-page-info {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.history-page-btn {
+    padding: 6px 14px;
+    border-radius: 999px;
+    border: 1px solid var(--border-color);
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.history-page-btn:disabled {
+    opacity: 0.5;
+    cursor: default;
+}
+
+.history-page-btn:not(:disabled):hover {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    color: var(--bg-dark-2);
+}
+
+@media (max-width: 768px) {
+    .order-card-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+}
